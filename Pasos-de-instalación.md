@@ -2,7 +2,7 @@
 1. clonar proyecto 
 2. empezar a trabajar
 3. subir cambios
-4. generar war
+4. [Despedida](Despedida)
 ````
 entrar en localhost
 ````
